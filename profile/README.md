@@ -13,6 +13,8 @@
 | [Ektara](https://twistorlabs.com/products/ektara) | AI telecalling for Indian businesses. Calls each new lead in their language and books the next step. | In build |
 | [Sangi](https://twistorlabs.com/products/sangi) | A terminal coding agent that puts every run on a receipt, with a hard budget stop. | In build |
 | [Sholes](https://sholes.twistorlabs.com) | Your keyboard, tuned like an instrument. A keyboard sound on every key press, in any app, on Mac and Windows. | In build |
+| [Lasker](https://lasker.twistorlabs.com) | Finds the moves you got wrong in your own chess games, explains why, and drills them until they stick. | Beta, web |
+| [Handled](https://handled.twistorlabs.com) | A personal agent that reads your mail, calendar and docs, then asks before it acts. Nothing happens until you approve. | Closed beta |
 | [Genizah](https://genizah.twistorlabs.com) | Free up disk space without losing what matters. Asks first, sends files to the Trash. | Live, free |
 | [The Twistor's Engineer](https://engineer.twistorlabs.com) | Engineering rules your coding agent can cite. 14 skills, 150 rules, each one sourced. | Live, free |
 
